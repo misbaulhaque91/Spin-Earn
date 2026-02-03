@@ -1,0 +1,5 @@
+{
+  "name": "Spin & Earn",
+  "description": "A mobile-first 'Spin & Earn' web application featuring daily bonuses, a lucky wheel, wallet management, and a referral system. Built with React and Firebase.",
+  "requestFramePermissions": []
+}
